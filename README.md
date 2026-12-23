@@ -5,7 +5,7 @@
 | Task | Go straight to |
 |---|---|
 | **1. Find the problem** | [Issues](#task-1--find-the-problem) · [Screenshots and videos](evidence/clean/) |
-| **2. Build the improvement** | [Sign-up](https://marleenyen.github.io/respondio-onboarding/) · [Connect Gmail](https://marleenyen.github.io/respondio-onboarding/#intro) · [App password form](https://marleenyen.github.io/respondio-onboarding/#form) · [Forwarding steps](https://marleenyen.github.io/respondio-onboarding/#forwarding) · [Components in Storybook](https://marleenyen.github.io/respondio-onboarding/storybook/) |
+| **2. Build the improvement** | [Sign-up](https://marleenyen.github.io/respondio-onboarding/) · [Connect Gmail](https://marleenyen.github.io/respondio-onboarding/#intro) · [App password form](https://marleenyen.github.io/respondio-onboarding/#form) · [Forwarding steps](https://marleenyen.github.io/respondio-onboarding/#forwarding) · [Components in Storybook](https://marleenyen.github.io/respondio-onboarding/storybook/) · [Design tokens](respondio-onboarding/tokens/tokens.css) |
 | **3. Make it reusable** | [Second screen: WhatsApp](https://marleenyen.github.io/respondio-onboarding/#second) · [Component guide](docs/components.md) · [Prompt and corrections](docs/prompt.md) · [Adoption plan](#how-another-team-would-use-this) |
 
 ---

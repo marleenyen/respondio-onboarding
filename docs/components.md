@@ -9,7 +9,7 @@ The five components I made for the new Gmail setup. You can try them all in Stor
 4. **Errors sit under their field** and say what to do next.
 5. **Never say it's done before it is.** In a real product, tick a step only after it has been checked.
 6. **Write for someone who isn't technical.** Explain words like "app password" the first time.
-7. **Don't add new styles to a component.** If something is missing, combine the ones here, or ask.
+7. **New screens use only these five components.** Don't create new ones or add new styles to them. If something is missing, combine the ones here, or ask.
 8. **Spacing around components** goes in your screen's own CSS file, with tokens: `--space-3` inside a group, `--space-6` between groups. Body text is `--font-size-md` (14px).
 
 ### Page layout
