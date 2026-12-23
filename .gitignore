@@ -1,0 +1,10 @@
+node_modules
+dist
+storybook-static
+.DS_Store
+# Private working files: the clips and notes show personal email addresses
+evidence/*
+!evidence/clean/
+task1-notes.md
+test-screenshots
+.claude

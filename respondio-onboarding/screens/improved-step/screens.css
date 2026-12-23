@@ -1,0 +1,59 @@
+/* Layout only. Looks come from the components and tokens. */
+.heading { font-size: var(--font-size-xl); font-weight: var(--font-weight-bold); line-height: var(--line-height-xl); }
+.heading--large { font-size: var(--font-size-2xl); line-height: var(--line-height-2xl); }
+.subheading { margin-block-start: var(--space-1); color: var(--color-text-muted); font-size: var(--font-size-md); line-height: var(--line-height-sm); }
+
+.auth { display: grid; place-content: start center; min-block-size: 100dvh; padding: calc(50dvh - var(--space-32)) var(--space-4) var(--space-4); grid-template-columns: minmax(0, var(--size-auth)); }
+.auth__form { display: grid; gap: var(--space-3); }
+.auth__title { margin-block-end: var(--space-5); color: var(--color-text-muted); font-size: var(--font-size-lg); font-weight: var(--font-weight-semibold); line-height: var(--line-height-lg); }
+.auth__form > .button { margin-block-start: var(--space-5); }
+
+.intro { padding-block-start: var(--space-3); }
+.intro__hero { max-inline-size: 100%; block-size: auto; margin-block: var(--space-18) var(--space-7); }
+.intro__action { margin-block: var(--space-5) var(--space-18); }
+
+.form__heading { margin-block-start: var(--space-7); }
+.form__fields { display: grid; gap: var(--space-6); margin-block: var(--space-5); }
+
+.guide { display: flex; align-items: center; gap: var(--space-4); margin-block-end: var(--space-3); }
+.guide + p { line-height: var(--line-height-sm); }
+.guide__image { inline-size: var(--size-guide-image); block-size: var(--size-guide-image-height); border-radius: var(--radius-md); object-fit: cover; }
+.guide__steps { flex: 1; min-inline-size: 0; padding-block-start: var(--space-1); }
+.guide__steps strong { color: var(--color-text-step); font-weight: var(--font-weight-semibold); }
+.guide__paste { display: grid; justify-items: start; gap: var(--space-3); padding-block-end: var(--space-1); }
+.guide__paste .field { inline-size: 100%; }
+
+.forwarding { padding-block-start: var(--space-5); }
+.forwarding__address { margin-block: var(--space-4) var(--space-5); }
+.forwarding__action { margin-block-start: var(--space-4); }
+
+.success { display: flex; justify-content: space-between; gap: var(--space-12); padding: var(--space-23) 0 0 var(--space-7); }
+.success__copy { display: grid; align-content: start; gap: var(--space-5); max-inline-size: var(--size-copy-block); color: var(--color-text-muted); font-size: var(--font-size-md); line-height: var(--line-height-sm); }
+.success__copy .heading { margin-block-end: var(--space-1); color: var(--color-text); }
+.success__buttons { display: grid; gap: var(--space-2); }
+.success__actions { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); font-size: var(--font-size-sm); }
+.success__qr { display: grid; place-items: center; inline-size: var(--size-qr); block-size: var(--size-qr); border: var(--border-width) dashed var(--color-border-control); border-radius: var(--radius-md); background: var(--color-surface); color: var(--color-text-muted); }
+.success__link { display: flex; align-items: center; gap: var(--space-4); margin-block: var(--space-2) var(--space-1); }
+
+.demo { display: grid; place-content: center; min-block-size: 100dvh; padding: var(--space-4); grid-template-columns: minmax(0, var(--size-auth)); }
+.demo__actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.demo__fields { display: grid; gap: var(--space-4); }
+
+@media (min-width: 1280px) {
+  .success { inline-size: min(var(--size-success), calc(100vw - var(--size-dialog-left) - var(--space-12))); }
+}
+@media (max-width: 1023px) {
+  .intro__hero { margin-block: var(--space-6); }
+  .intro__action { margin-block-end: var(--space-8); }
+  .success { flex-direction: column; align-items: flex-start; gap: var(--space-8); padding: var(--space-8) 0 0; }
+}
+@media (max-width: 767px) {
+  .page-back { display: none; }
+  .intro, .forwarding { padding-block-start: 0; }
+  .intro__hero { margin-block: var(--space-2) var(--space-5); }
+  .form__heading { margin-block-start: 0; }
+  .success { padding-block-start: var(--space-2); }
+  .guide { flex-direction: column; align-items: stretch; }
+  .guide__image { inline-size: 100%; }
+  .success__actions { align-self: stretch; }
+}

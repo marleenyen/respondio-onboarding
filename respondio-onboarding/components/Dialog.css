@@ -1,0 +1,22 @@
+.dialog {
+  border: 0; border-radius: var(--radius-md); background: var(--color-surface); color: var(--color-text);
+  inline-size: min(var(--size-content), calc(100vw - var(--size-dialog-left) - var(--space-6)));
+  max-block-size: calc(100dvh - var(--space-8)); margin: 0; padding: var(--space-6) var(--space-6) var(--space-8); overflow: auto;
+  inset-block-start: min(var(--size-dialog-top), max(var(--space-4), calc((100dvh - var(--size-dialog-height)) / 2))); inset-inline-start: var(--size-dialog-left);
+}
+.dialog::backdrop { background: var(--color-overlay); }
+.dialog__header { display: flex; align-items: center; gap: var(--space-2); }
+.dialog__title { flex: 1; font-size: var(--font-size-xl); font-weight: var(--font-weight-semibold); line-height: var(--line-height-xl); }
+.dialog__description { margin-block-start: var(--space-1); }
+.dialog__body { margin-block-start: var(--space-3-5); }
+.dialog__body > ol { display: grid; gap: var(--space-2); }
+
+/* A card inside a pop-up lines up with the pop-up's title. */
+.dialog .setup-card { padding: 0; }
+
+@media (max-width: 1023px) {
+  .dialog { inset: 0; margin: auto; inline-size: min(var(--size-content), calc(100vw - var(--space-8))); }
+}
+@media (max-width: 767px) {
+  .dialog { padding: var(--space-4); }
+}

@@ -1,0 +1,56 @@
+.button {
+  position: relative;
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  border: var(--border-width) solid transparent; border-radius: var(--radius-md);
+  background: none; font-size: var(--font-size-md); line-height: var(--line-height-sm);
+  text-decoration: none; white-space: nowrap; cursor: pointer;
+  transition: background-color var(--duration-fast), border-color var(--duration-fast), color var(--duration-fast);
+}
+.button svg { flex: none; }
+.button--sm { min-block-size: var(--size-button-sm); padding-inline: var(--space-2-5); }
+.button--md { min-block-size: var(--size-button-md); padding-inline: var(--space-3-5); }
+.button--lg { min-block-size: var(--size-button-lg); padding-inline: var(--space-12); border-radius: var(--radius-lg); }
+.button--block { display: flex; inline-size: 100%; }
+
+.button--primary { background: var(--color-action); color: var(--color-text-on-dark); }
+.button--primary:hover { background: var(--color-action-hover); }
+.button--primary:active { background: var(--color-action-pressed); }
+.button--secondary { background: var(--color-page); border-color: var(--color-border); color: var(--color-text); }
+.button--secondary:hover { background: var(--color-surface-hover); border-color: var(--color-border-hover); }
+
+.button:disabled { background: var(--color-surface-disabled); border-color: transparent; color: var(--color-text-disabled); cursor: not-allowed; }
+.button.is-loading { cursor: progress; }
+
+/* Text buttons sit inside sentences, so they take the size of the text around them. */
+.button--link, .button--text {
+  display: inline; min-block-size: 0; padding: 0; border: 0; border-radius: var(--radius-sm);
+  font: inherit; text-align: start; white-space: normal;
+}
+.button--link { color: var(--color-action); }
+.button--text { color: var(--color-text-step); font-weight: var(--font-weight-semibold); }
+.button--link:hover { color: var(--color-action-hover); text-decoration: underline; }
+.button--link:disabled, .button--text:disabled { background: none; }
+.button--link svg, .button--text svg { display: inline-block; vertical-align: middle; }
+.button--link svg:first-child { margin-inline-end: var(--space-1); }
+.button--link svg:not(:first-child) { margin-inline-start: var(--space-1); }
+.button--text svg { inline-size: var(--space-3); block-size: var(--space-3); margin-inline-start: var(--space-1); }
+.button--strong { font-weight: var(--font-weight-medium); }
+
+.button--icon { min-block-size: var(--size-tap); min-inline-size: var(--size-tap); padding: 0; color: var(--color-text); }
+.button--icon:hover { background: var(--color-surface-step); }
+.button--outline-icon { min-block-size: var(--size-button-sm); min-inline-size: var(--size-button-sm); padding: 0; background: var(--color-page); border-color: var(--color-border); }
+.button--outline-icon:hover { border-color: var(--color-border-hover); }
+
+.button__spinner {
+  inline-size: var(--space-3); block-size: var(--space-3); border-radius: var(--radius-full);
+  border: var(--focus-width) solid currentColor; border-inline-end-color: transparent;
+  animation: button-spin var(--duration-spin) linear infinite;
+}
+.button__copied:empty { position: absolute; }
+.button__copied:not(:empty) {
+  position: absolute; z-index: 1; inset-block-end: calc(100% + var(--space-1)); inset-inline-end: 0;
+  padding: var(--space-1) var(--space-2); border-radius: var(--radius-md);
+  background: var(--color-tooltip); color: var(--color-text-on-dark);
+  font-size: var(--font-size-xs); font-weight: var(--font-weight-medium); line-height: var(--line-height-tight);
+}
+@keyframes button-spin { to { transform: rotate(360deg); } }

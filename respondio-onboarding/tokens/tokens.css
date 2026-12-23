@@ -1,0 +1,159 @@
+/* Every design value lives here. Components and screens only use these names.
+   Values were measured from the design SVGs (1512 x 862). */
+:root {
+  /* Colour: text */
+  --color-text: #282e34;
+  --color-text-soft: #596574;
+  --color-text-muted: #626f7f;
+  --color-text-step: #5a5a5a;
+  --color-text-placeholder: #97a0aa;
+  --color-text-disabled: #8f8f94;
+  --color-text-on-dark: #ffffff;
+
+  /* Colour: actions */
+  /* One blue for buttons, links, ticks and focus. The design had #1a6eff and #4287ff;
+     this is slightly darker so white button text and small links are easy to read. */
+  --color-action: #1763ea;
+  --color-action-hover: #1257d0;
+  --color-action-pressed: #0e47ad;
+
+  /* Colour: surfaces */
+  --color-page: #ffffff;
+  --color-surface: #f7f8fb;
+  --color-surface-step: #eff1f4;
+  --color-surface-done: #e6efff;
+  --color-surface-readonly: #f2f2f3;
+  --color-surface-disabled: #e2e2e4;
+  --color-surface-hover: #f7f8fb;
+  --color-banner: #e6efff;
+  --color-nav: #f0f5ff;
+  --color-tooltip: #3e3e41;
+  --color-overlay: rgb(0 0 0 / 0.2);
+  --color-overlay-strong: rgb(0 0 0 / 0.6);
+  --color-start: #f7fbfe;
+
+  /* Colour: tags and channel cards */
+  --color-tag-popular: #dbf5e1;
+  --color-tag-popular-text: #197633;
+  --color-tag-new: #ffebd1;
+  --color-tag-new-text: #a35200;
+  --color-guide: #b054de;
+  --color-ai: #6157e8;
+  --color-tint-green: rgb(51 199 88 / 0.1);
+  --color-tint-grey: rgb(82 82 90 / 0.18);
+  --color-tint-blue: rgb(66 135 255 / 0.12);
+  --color-tint-sky: rgb(107 184 255 / 0.12);
+  --color-tint-pink: rgb(217 79 192 / 0.1);
+  --color-tint-purple: rgb(140 124 240 / 0.12);
+  --color-tint-orange: rgb(250 169 74 / 0.12);
+
+  /* Colour: lines and states */
+  --color-border: rgb(53 60 69 / 0.16);
+  --color-border-hover: rgb(53 60 69 / 0.4);
+  --color-border-control: #8f8f94;
+  --color-control-locked: #cccccc;
+  --color-count-idle: rgb(9 32 77 / 0.2);
+  --color-error: #ff382e;
+  --color-success: #197633;
+
+  /* Type */
+  --font-family: 'Inter Variable', system-ui, sans-serif;
+  --font-size-2xs: 0.625rem;  /* 10 */
+  --font-size-xs: 0.75rem;    /* 12 */
+  --font-size-sm: 0.8125rem;  /* 13 */
+  --font-size-md: 0.875rem;   /* 14 */
+  --font-size-lg: 1rem;       /* 16 */
+  --font-size-xl: 1.25rem;    /* 20 */
+  --font-size-2xl: 1.5rem;    /* 24 */
+  --line-height-tight: 0.9375rem; /* 15 */
+  --line-height-xs: 1.125rem; /* 18 */
+  --line-height-sm: 1.25rem;  /* 20 */
+  --line-height-lg: 1.5rem;   /* 24 */
+  --line-height-loose: 1.5625rem; /* 25 */
+  --line-height-xl: 1.75rem;  /* 28 */
+  --line-height-2xl: 2rem;    /* 32 */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Spacing */
+  --space-1: 0.25rem;  /* 4 */
+  --space-2: 0.5rem;   /* 8 */
+  --space-2-5: 0.625rem; /* 10 */
+  --space-3: 0.75rem;  /* 12 */
+  --space-3-5: 0.875rem; /* 14 */
+  --space-4: 1rem;     /* 16 */
+  --space-5: 1.25rem;  /* 20 */
+  --space-6: 1.5rem;   /* 24 */
+  --space-7: 1.875rem; /* 30 */
+  --space-8: 2rem;     /* 32 */
+  --space-9: 2.25rem;  /* 36 */
+  --space-10: 2.5rem;  /* 40 */
+  --space-12: 3rem;    /* 48 */
+  --space-14: 3.5rem;  /* 56 */
+  --space-18: 4.5rem;  /* 72 */
+  --space-20: 4.875rem; /* 78 */
+  --space-23: 5.625rem; /* 90 */
+  --space-24: 6.125rem; /* 98 */
+  --space-32: 8rem;    /* 128 */
+
+  /* Shape */
+  --radius-sm: 0.25rem;  /* 4 */
+  --radius-md: 0.5rem;   /* 8 */
+  --radius-lg: 0.625rem; /* 10 */
+  --radius-full: 999px;
+  --border-width: 1px;
+  --focus-width: 2px;
+
+  /* Sizes */
+  --size-button-sm: 1.75rem;  /* 28 */
+  --size-button-md: 2rem;     /* 32 */
+  --size-button-lg: 2.5rem;   /* 40 */
+  --size-field: 1.9375rem;    /* 31 */
+  --size-step-row: 1.4375rem; /* 23 */
+  --size-step-box: 3.375rem;   /* 54 */
+  --size-marker: 1rem;        /* 16 */
+  --size-count: 1.125rem;     /* 18 */
+  --size-tap: 1.5rem;         /* 24 */
+  --size-nav: 3rem;           /* 48 */
+  --size-phone-bar: 4.0625rem;  /* 65 */
+  --size-phone-nav: 3.5rem;     /* 56 */
+  --size-banner: 3.25rem;     /* 52 */
+  --size-side: 13.4375rem;    /* 215 */
+  --size-logo: 7rem;          /* 112 */
+  --size-logo-sm: 2.5rem;     /* 40 */
+  --size-thumb: 9.5625rem;    /* 153 */
+  --size-tooltip: 13.625rem;  /* 218 */
+  --size-content: 56.5rem;    /* 904 */
+  --size-content-wide: 58.5rem; /* 936 */
+  --size-success: 65.25rem;   /* 1044 */
+  --size-chapters: 21.6875rem;/* 347 */
+  --size-guide-image: 15.4375rem; /* 247 */
+  --size-guide-image-height: 9.4375rem; /* 151 */
+  --size-auth: 32.3125rem;    /* 517 */
+  --size-qr: 12.625rem;       /* 202 */
+  --size-copy-block: 43rem;   /* 688 */
+  --size-dialog-wide: 62.6875rem; /* 1003 */
+  --size-card: 16rem;             /* 256, smallest channel card */
+  --size-card-height: 10.8125rem; /* 173 */
+  --size-composer: 5rem;          /* 80 */
+  --size-search: 18.75rem;        /* 300 */
+  --size-list: 18.75rem;          /* 300 */
+  --size-message: 36rem;          /* 576 */
+  --size-start: 55.125rem;        /* 882 */
+  --size-orbit: 16.6875rem;       /* 267 */
+  --size-feature: 2.0625rem;      /* 33 */
+  --size-avatar: 2.3125rem;       /* 37 */
+  --size-dialog-height: 30.0625rem; /* 481 */
+  --size-dialog-top: 11.9375rem;  /* 191 */
+  --size-dialog-left: 19.4375rem; /* 311 */
+
+  /* Motion */
+  --duration-fast: 120ms;
+  --duration-spin: 800ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --duration-fast: 0ms; --duration-spin: 2400ms; }
+}

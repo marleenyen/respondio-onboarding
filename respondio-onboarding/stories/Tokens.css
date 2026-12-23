@@ -1,0 +1,7 @@
+.tokens { display: grid; gap: var(--space-2); }
+.tokens li { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-4); }
+.tokens code { min-inline-size: var(--size-tooltip); }
+.tokens__swatch, .tokens__corner { inline-size: var(--size-nav); block-size: var(--size-button-md); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-md); background: var(--sample); }
+.tokens__corner { border-radius: var(--sample); background: var(--color-surface-done); }
+.tokens__bar { inline-size: var(--sample); block-size: var(--space-4); background: var(--color-action); }
+.tokens__text { font-size: var(--sample); }

@@ -1,0 +1,32 @@
+.step { position: relative; padding: var(--space-2); border-radius: var(--radius-lg); background: var(--color-surface-step); transition: background-color var(--duration-fast); }
+.step__row { display: flex; align-items: center; gap: var(--space-2); inline-size: 100%; min-block-size: var(--size-step-row); padding: 0; border: 0; background: none; text-align: start; }
+.step__marker {
+  flex: none; display: grid; place-items: center; inline-size: var(--size-marker); block-size: var(--size-marker);
+  border: var(--border-width) solid var(--color-border-control); border-radius: var(--radius-sm); background: var(--color-page); color: var(--color-text-on-dark);
+}
+.step__title { flex: 1; font-weight: var(--font-weight-medium); }
+.step__body { padding-inline-start: var(--space-6); line-height: var(--line-height-loose); }
+
+.step--done { background: var(--color-surface-done); }
+.step--done .step__marker { border-color: var(--color-action); background: var(--color-action); }
+.step--locked .step__marker { background: var(--color-control-locked); }
+.step--checking .step__marker {
+  border: var(--focus-width) solid var(--color-action); border-inline-end-color: transparent; border-radius: var(--radius-full);
+  animation: step-spin var(--duration-spin) linear infinite;
+}
+
+.step--numbered .step__marker { border-color: var(--color-text-step); border-radius: var(--radius-full); background: none; color: var(--color-text-step); font-size: var(--font-size-2xs); line-height: 1; font-weight: var(--font-weight-semibold); }
+.step--numbered .step__title { color: var(--color-text-step); font-weight: var(--font-weight-semibold); }
+.step--numbered .step__body { padding-block-start: var(--space-2); }
+
+.step--compact { padding: 0; border-radius: var(--radius-md); }
+.step--compact .step__row { min-block-size: var(--size-button-md); padding-inline: var(--space-2); border-radius: var(--radius-md); }
+.step--compact .step__title { font-size: var(--font-size-xs); }
+.step__time { color: var(--color-action); font-size: var(--font-size-xs); font-weight: var(--font-weight-semibold); }
+button.step__row { cursor: pointer; }
+button.step__row[aria-disabled] { cursor: default; }
+.step--locked button.step__row { cursor: not-allowed; }
+.step--todo button.step__row:hover .step__marker { border-color: var(--color-action); background: var(--color-surface-done); }
+.step--done button.step__row:hover .step__marker { border-color: var(--color-action-hover); background: var(--color-action-hover); }
+button.step__row:not([role='checkbox']):hover, .step.is-current { background: var(--color-surface-done); }
+@keyframes step-spin { to { transform: rotate(360deg); } }

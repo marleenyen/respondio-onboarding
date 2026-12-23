@@ -1,0 +1,37 @@
+# Puts the prototype and Storybook online every time main changes.
+name: Publish to GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    defaults:
+      run:
+        working-directory: respondio-onboarding
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: respondio-onboarding/package-lock.json
+      - run: npm ci
+      - run: npm run check:tokens
+      - run: npm run build:site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: respondio-onboarding/dist
+      - id: deploy
+        uses: actions/deploy-pages@v4

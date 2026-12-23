@@ -1,0 +1,42 @@
+.field { display: grid; min-inline-size: 0; }
+.field__label {
+  position: relative; display: flex; align-items: center; gap: var(--space-1); margin-block-end: var(--space-1);
+  color: var(--color-text-muted); font-size: var(--font-size-xs); font-weight: var(--font-weight-semibold); line-height: var(--line-height-xs);
+}
+.field__info { display: inline-flex; }
+.field__info button {
+  display: grid; place-items: center; inline-size: var(--size-tap); block-size: var(--size-tap);
+  margin: calc(var(--space-1) * -1) calc(var(--space-2) * -1); padding: 0; border: 0;
+  border-radius: var(--radius-full); background: none; cursor: help;
+}
+.field__tooltip {
+  position: absolute; z-index: 2; inset-block-start: calc(100% + var(--space-1)); inset-inline-start: calc(var(--space-4) * -1);
+  inline-size: var(--size-tooltip); padding: var(--space-2); border-radius: var(--radius-md);
+  background: var(--color-tooltip); color: var(--color-text-on-dark);
+  font-size: var(--font-size-xs); font-weight: var(--font-weight-regular); line-height: var(--line-height-tight);
+}
+.field__box {
+  display: flex; align-items: center; min-block-size: var(--size-field); padding-inline: var(--space-3) var(--space-2);
+  border: var(--border-width) solid var(--color-border); border-radius: var(--radius-md); background: var(--color-page);
+  transition: border-color var(--duration-fast);
+}
+.field__box:hover { border-color: var(--color-border-hover); }
+.field__box:focus-within { border-color: var(--color-action); box-shadow: 0 0 0 var(--border-width) var(--color-action); }
+.field__box.has-error { border-color: var(--color-error); }
+.field__box.has-error:focus-within { box-shadow: 0 0 0 var(--border-width) var(--color-error); }
+.field__box.is-readonly { background: var(--color-surface-readonly); }
+.field__box.is-disabled { background: var(--color-surface-disabled); color: var(--color-text-disabled); }
+.field__box input { flex: 1; min-inline-size: 0; padding: 0; border: 0; background: none; outline: none; text-overflow: ellipsis; }
+.field__box input::placeholder { color: var(--color-text-placeholder); opacity: 1; }
+@media (max-width: 767px) { .field__box input { font-size: var(--font-size-lg); } } /* stops iPhones zooming in */
+.field__below { display: grid; gap: var(--space-2); margin-block-start: var(--space-2); }
+.field__error { color: var(--color-text-soft); font-size: var(--font-size-xs); line-height: var(--line-height-xs); }
+.field__error:empty { display: none; }
+.field__aside { justify-self: end; color: var(--color-text-soft); font-size: var(--font-size-xs); line-height: var(--line-height-xs); }
+.field__aside .button { font-weight: var(--font-weight-medium); }
+.field__rules { display: grid; gap: var(--space-1); margin-block-start: var(--space-2); color: var(--color-text-soft); font-size: var(--font-size-xs); line-height: var(--line-height-xs); }
+.field__rules li { display: flex; align-items: center; gap: var(--space-2); }
+.field__rule-mark { display: grid; place-items: center; inline-size: var(--space-3); block-size: var(--space-3); border-radius: var(--radius-full); background: var(--color-text-soft); color: var(--color-text-on-dark); }
+.field__rule-mark svg { inline-size: var(--space-2); }
+.field__rules .is-met { color: var(--color-success); }
+.field__rules .is-met .field__rule-mark { background: var(--color-success); }
